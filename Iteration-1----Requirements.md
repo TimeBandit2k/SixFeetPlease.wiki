@@ -16,6 +16,11 @@ Students are slowly being moved away from the traditional classroom, in favor of
 - The user can receive updates from the group or create said updates themselves. 
 
 
+### UML Diagram
+
+
+
+
 ### Architecture
 #### Chat and chat formatting
 Existing language frameworks like HTML and CSS will do good for basic text chat, as well as formatting it to start.

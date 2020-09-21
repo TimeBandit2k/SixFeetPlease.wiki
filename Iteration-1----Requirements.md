@@ -42,7 +42,7 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 ### Key use-cases
-#### <Matching Algorithm> Suggest Connection (with other User)
+<Matching Algorithm> Suggest Connection (with other User)
 
 
 ### Architecture

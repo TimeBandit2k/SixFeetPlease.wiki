@@ -42,11 +42,15 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 ### Architecture
+#### Server
+Since it is a university based platformer, this project will intend to use ASU server in order to maintain the communication function.
 #### Chat and chat formatting
 Existing language frameworks like HTML and CSS will do good for basic text chat, as well as changing its format (Bold, Italic, Underline, Strikethrough, Spoil Tag).
 #### Algorithm
 We will put the user's ID into the database as tag name base on their similarities in: Year of Birth, Major, Interest, and Hobbies. 
 #### Communication
-Every message has to be transferred in some way. The best method is through a server, which would receive said message, and then transfer it to the appropriate client in a secure way. 
+We will mainly use PHP to communicate with the server (write new messages to the server, read message from the server, and implement a basic security protocal). Next, MySQL will help keep track of the active user and the social group. Finally, Jquery/Javascript will handle the client side functions (sending the message, check for new message, or filter message)
+#### UI Design
+We are considering to use either CSS or HTML language to handle the UI Design. 
 
 

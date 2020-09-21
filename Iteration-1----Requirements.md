@@ -18,12 +18,15 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 ### Architecture
 - Chat and chat formatting
+
 Existing language frameworks like HTML and CSS will do good for basic text chat, as well for mormatting it to start.
 
 - Algorithm
-Some tyoep of learning algorithm could be used to match users with one another, possibly through keywords in each users bio. 
+
+Some type of learning algorithm could be used to match users with one another, possibly through keywords in each users bio. 
 
 - Communication
-Every messagw has to be transferred by some way. The best method is through a server, which would recieve said message, and then transfer it to the appropriate client in a secure way. 
+
+Every message has to be transferred by some way. The best method is through a server, which would recieve said message, and then transfer it to the appropriate client in a secure way. 
 
 

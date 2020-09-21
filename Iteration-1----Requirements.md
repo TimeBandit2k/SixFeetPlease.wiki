@@ -41,6 +41,10 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 
+### Key use-cases
+#### <Matching Algorithm> Suggest Connection (with other User)
+
+
 ### Architecture
 #### Server
 Since it is a university based platformer, this project will intend to use ASU server in order to maintain the communication function.

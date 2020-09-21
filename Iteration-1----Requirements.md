@@ -4,16 +4,19 @@
 
 ### Team info
 Members: Sevin Hawkins, Cong Huan Tran
+
 Team Name: Six Feet Please!
 
 ### Vision Statement
-Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best. 
+Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best under the supervising of the ASU Commettee.
 
 ### Features
 - Allow the user to create a profile, which allows for further customization, such as an avatar, a personal bio, and likes and interests to be displayed. 
-- Allow users to communicate randomly with other users on the platform by using a matching algorithm. This algorithm uses the user's likes and interests to better match them with other chats and users on the site. This feature can also be disabled entirely. 
-- The user can create their social group chats, whether they are a teacher or student. 
-- The user can receive updates from the group or create said updates themselves. 
+- Allow users to texting / calling with other users on the platform by adding friends together. A suggesting algorithm will be used to recommend users of other students / instructor's likes and interests to connect people together. User can ignore this functionality entirely. 
+- The platfomer's suggesting algorithm will only use the information provided from the user (major field, interests and hobbies, date of birth, and roles at the University) to provide suggestion on connection between user in the platform.
+- The user can create their social group or join an existing one, whether they are a teacher or student (with the approval of the ASU IT Deparment to create a social group). They can manage the settings as well as the members of the Social Group.
+- Admin of a Social Group can give annoucement, or hold an event virtually on the Social Group.
+
 
 
 ### UML Diagram
@@ -23,11 +26,9 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 ### Architecture
 #### Chat and chat formatting
-Existing language frameworks like HTML and CSS will do good for basic text chat, as well as formatting it to start.
-
+Existing language frameworks like HTML and CSS will do good for basic text chat, as well as changing its format (Bold, Italic, Underline, Strikethrough, Spoil Tag).
 #### Algorithm
-Some type of learning algorithm could be used to match users with one another, possibly through keywords in each user's bio. 
-
+We will put the user's ID into the database as tag name base on their similarities in: Year of Birth, Major, Interest, and Hobbies. 
 #### Communication
 Every message has to be transferred in some way. The best method is through a server, which would receive said message, and then transfer it to the appropriate client in a secure way. 
 

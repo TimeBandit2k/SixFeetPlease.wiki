@@ -1,5 +1,3 @@
-Markup : 
-
          0. Project/Product Title
 
          1. Team Info: 

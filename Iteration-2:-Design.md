@@ -46,15 +46,19 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 ### Architecture
-#### Server
-Since it is a university based platformer, this project will intend to use ASU server in order to maintain the communication function.
-#### Chat and chat formatting
-Existing language frameworks like HTML and CSS will do good for basic text chat, as well as changing its format (Bold, Italic, Underline, Strikethrough, Spoil Tag).
-#### Algorithm
-We will put the user's ID into the database as tag name base on their similarities in: Year of Birth, Major, Interest, and Hobbies. 
-#### Communication
-We will mainly use PHP to communicate with the server (write new messages to the server, read message from the server, and implement a basic security protocal). Next, MySQL will help keep track of the active user and the social group. Finally, Jquery/Javascript will handle the client side functions (sending the message, check for new message, or filter message)
-#### UI Design
-We are considering to use either CSS or HTML language to handle the UI Design. 
+#### Overview
+For the very best of this social – platform project, we will have three main Architecture Design: Server Hosting, User Interface, and the Suggestion Algorithm. After extensive research, we have decided that we will replicate Discord API, reusing code and package that have been used for the mentioning application in order to host and complete our social – platform.
+##### Server Hosting
+One of the most important components of the social – platform. We will be using WAMP Server: an available tool to host a local server for this social – platform and is capable of hosting an online server to the world! Implementing for Windows, it also includes MySQL – of which will be used to store user’s data, message history, basic information – and PHP – needed tools to maintain communication between the User End and Client End, for example: constantly updating the User Status (Online, Idle, Offline), notify a new message, or a new user join the Voice Channel.
+##### User Interface
+To come along with the Server Architecture, a well – made and easy-to-use UI is required to handle the front-end process. We will be using a combination HTML of CSS to build the structure of Web as well as the Web Design, underneath it will be the JavaScript code – where some interaction from the UI will be made to synchronize with the Server.
+##### Client 
+We have decided that we will re-use and implement WebRTC – Website Real Time Communication comprised of networking, audio, and video components that is crucial to handle the communication between users – into our project. We are talking about hosting an immediate communication line between multiple users at any time in a server, and there can be nested Voice Channel too, so this will be the best free-source library to start with.
+##### User Suggestion Algorithm
+Along with the Server Hosting design, we will be using C++ - a custom script that is capable of taking advantage of the user’s information from the server and match them together. With all the information store as Library (we are still implementing on how to store the user’s data in the MySQL database, maybe as a binary tree), we will pick a user’s information as first handed, then scan through the list and match people between big categories (Majors and Interest) and small categories (other component such as year of birth, pre-described characteristics) 
+#### All frameworks and libraries required (will be constantly update as the project moves on):
+Developing Tools: Visual Studio (IDE), Node.JS, ParcelJS, Github (sure why not?)
+Frameworks: Discord UI, Google – WebRTC, WAMP Server, jQuery JavaScript library, 
+Languages: JavaScript, CSS, HTML, PHP, MySQL.
 
 

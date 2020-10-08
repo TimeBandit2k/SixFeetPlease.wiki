@@ -22,7 +22,7 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 ### UML Diagram
-![](https://media.discordapp.net/attachments/750473289545285772/763625443172548608/UML_case_diagram.png)
+![](https://media.discordapp.net/attachments/750473289545285772/763625938923290634/UML_case_diagram.png)
 
 
 

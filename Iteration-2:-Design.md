@@ -41,7 +41,9 @@ We have decided that we will re-use and implement WebRTC – Website Real Time C
 Along with the Server Hosting design, we will be using C++ - a custom script that is capable of taking advantage of the user’s information from the server and match them together. With all the information store as Library (we are still implementing on how to store the user’s data in the MySQL database, maybe as a binary tree), we will pick a user’s information as first handed, then scan through the list and match people between big categories (Majors and Interest) and small categories (other component such as year of birth, pre-described characteristics) 
 #### All frameworks and libraries required (will be constantly update as the project moves on):
 Developing Tools: Visual Studio (IDE), Node.JS, ParcelJS, Github (sure why not?)
+
 Frameworks: Discord UI, Google – WebRTC, WAMP Server, jQuery JavaScript library, 
+
 Languages: JavaScript, CSS, HTML, PHP, MySQL.
 
 

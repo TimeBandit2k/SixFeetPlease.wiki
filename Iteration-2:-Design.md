@@ -8,14 +8,16 @@ Members: Sevin Hawkins, Cong Huan Tran
 Team Name: Six Feet Please!
 
 ### Vision Statement
-Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best under the supervising of the ASU Commettee.
+Students are slowly being moved away from the traditional classroom, in favor of online learning. With this change, there arises a new problem of students not getting that social interaction. We aim to create a social platform for students and instructors alike, to interact with one another, in a way that suits them best under the supervisor of the administrator.
 
-### Features
+### Features (fundemental function of the social platform)
 - Allow the user to create a profile, which allows for further customization, such as an avatar, a personal bio, and likes and interests to be displayed. 
-- Allow users to texting / calling with other users on the platform by adding friends together. A suggesting algorithm will be used to recommend users of other students / instructor's likes and interests to connect people together. User can ignore this functionality entirely. 
-- The platfomer's suggesting algorithm will only use the information provided from the user (major field, interests and hobbies, date of birth, and roles at the University) to provide suggestion on connection between user in the platform.
-- The user can create their social group or join an existing one, whether they are a teacher or student (with the approval of the ASU IT Deparment to create a social group). They can manage the settings as well as the members of the Social Group.
-- Admin of a Social Group can give annoucement, or hold an event virtually on the Social Group.
+- Allow users to texting / calling directly with other users on the platform after adding friends together. 
+- A suggesting algorithm will be used to recommend users of other students / instructor's likes and interests to connect people together. User can ignore this functionality entirely. 
+- The user can create their social group or join an existing one (a server). A request will be sent to the admin to consider before a server can be opened and visible to every other users. The requester will be granted as the administrator of the server, and they can manage the settings as well as the members of the server.
+### Extended feature 
+- Admin of the server can grant different roles to the user, and which each role grant different access to the server management. User with no roles count as the lowest role - priority in the server.
+- Admin of a server can give annoucement, or hold an event virtually on the Social Group.
 
 
 

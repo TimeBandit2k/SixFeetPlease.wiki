@@ -24,23 +24,6 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 
 
-
-### UI Design
-
-![](https://cdn.discordapp.com/attachments/750473289545285772/757457820827254934/202009202248241000.jpg)
-
-
-![](https://cdn.discordapp.com/attachments/750473289545285772/757457830390268014/202009202248241002.jpg)
-
-
-![](https://cdn.discordapp.com/attachments/750473289545285772/757457834005889044/202009202248241003.jpg)
-
-
-![](https://cdn.discordapp.com/attachments/750473289545285772/757457837663322162/202009202248241004.jpg)
-
-
-
-
 ### Key use-cases
 <Matching Algorithm> Suggest Connection (with other User)
 

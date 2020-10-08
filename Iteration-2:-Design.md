@@ -60,6 +60,6 @@ Developing Tools: Visual Studio (IDE), Node.JS, ParcelJS, Github (sure why not?)
 
 Frameworks: Discord UI, Google – WebRTC, WAMP Server, jQuery JavaScript library, 
 
-Languages: JavaScript, CSS, HTML, PHP, MySQL.
+Languages: JavaScript, CSS, HTML, PHP, MySQL, C++.
 
 

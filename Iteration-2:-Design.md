@@ -28,6 +28,20 @@ Students are slowly being moved away from the traditional classroom, in favor of
 
 ### Key use-cases
 <Matching Algorithm> Suggest Connection (with other User)
+(potential changes below)
+
+Action: Suggest connection with other users
+Actors: User and algorithm subsystem
+Description: Using the information the user has provided on their profile, the matching algorithm will look work users with similar interests as them, and show each user a personalized list of other users who would be a good fit for them.
+Stimulus: Once the user has given as much information as they wish to provide, the algorithm searches for users relative to the information given.
+Response: A list will show suggested users, based on the information previously gathered.
+
+
+Action: Managing user profiles
+Actors: User and main system
+Description: Every user has their own individual profile which they can put their information. For example, maybe a bio, a custom status, or maybe a different name to go by. 
+Stimulus: User edits information on their profile
+Response: System saves changes and updates the profile with any changed information.
 
 
 ### Architecture

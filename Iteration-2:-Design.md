@@ -15,7 +15,7 @@ Students are slowly being moved away from the traditional classroom, in favor of
 - Allow users to texting / calling directly with other users on the platform after adding friends together. 
 - A suggesting algorithm will be used to recommend users of other students / instructor's likes and interests to connect people together. User can ignore this functionality entirely. 
 - The user can create their social group or join an existing one (a server). A request will be sent to the admin to consider before a server can be opened and visible to every other users. The requester will be granted as the administrator of the server, and they can manage the settings as well as the members of the server.
-### Extended feature 
+### Extended features
 - Admin of the server can grant different roles to the user, and which each role grant different access to the server management. User with no roles count as the lowest role - priority in the server.
 - Admin of a server can give annoucement, or hold an event virtually on the Social Group.
 

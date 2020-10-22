@@ -23,7 +23,6 @@
 
     iii. Non functional requirements
 
-
           a. Usability
 
           b. Reliability
@@ -41,7 +40,6 @@
           h. Legal
 
      iv. System models
-
 
           a. Scenarios
 

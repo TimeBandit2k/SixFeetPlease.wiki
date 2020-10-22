@@ -1,4 +1,4 @@
-### Requirements Analysis Document (RAD)
+## Requirements Analysis Document (RAD)
 1. Introduction
 
       i. Purpose of the system

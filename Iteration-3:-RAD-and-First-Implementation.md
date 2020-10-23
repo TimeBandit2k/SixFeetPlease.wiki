@@ -45,6 +45,8 @@
 
           b. Use case model
 
+[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.drawio]]
+
           c. Object model
 
           d. Dynamic model

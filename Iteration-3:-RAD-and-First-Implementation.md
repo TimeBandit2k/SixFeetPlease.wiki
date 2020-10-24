@@ -63,6 +63,8 @@
 
          4. Dynamic model
 
+           [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model.svg|alt=UML%20Dynamic%20model]]
+
          5. User interface—navigational paths and screen mock-ups
 
 4. Glossary

@@ -57,13 +57,13 @@
 
 [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 
-         c. Object model
+         3. Object model
 
 [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
-         d. Dynamic model
+         4. Dynamic model
 
-         e. User interface—navigational paths and screen mock-ups
+         5. User interface—navigational paths and screen mock-ups
 
 4. Glossary
 

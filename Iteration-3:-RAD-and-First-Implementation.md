@@ -59,6 +59,8 @@
 
           c. Object model
 
+[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
+
           d. Dynamic model
 
           e. User interface—navigational paths and screen mock-ups

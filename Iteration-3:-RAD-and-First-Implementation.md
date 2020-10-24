@@ -55,7 +55,7 @@
 
           b. Use case model
 
-[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.drawio|alt=UML%20case]]
+[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 
           c. Object model
 

@@ -33,27 +33,27 @@
 
       3. Non functional requirements
 
-         a. Usability
+         1. Usability
 
-         b. Reliability
+         2. Reliability
 
-         c. Performance
+         3. Performance
 
-         d. Supportability
+         4. Supportability
 
-         e. Implementation
+         5. Implementation
 
-         f. Interface
+         6. Interface
 
-         g. Packaging
+         7. Packaging
 
-         h. Legal
+         8. Legal
 
       4. System models
 
-         a. Scenarios
+         1. Scenarios
 
-         b. Use case model
+         2. Use case model
 
 [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 

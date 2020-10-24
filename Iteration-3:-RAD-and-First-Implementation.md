@@ -55,11 +55,11 @@
 
          2. Use case model
 
-[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
+           [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 
          3. Object model
 
-[[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
+           [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
          4. Dynamic model
 

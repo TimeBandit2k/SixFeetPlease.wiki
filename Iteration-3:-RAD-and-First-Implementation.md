@@ -33,37 +33,37 @@
 
     iii. Non functional requirements
 
-          a. Usability
+      a. Usability
 
-          b. Reliability
+      b. Reliability
 
-          c. Performance
+      c. Performance
 
-          d. Supportability
+      d. Supportability
 
-          e. Implementation
+      e. Implementation
 
-          f. Interface
+      f. Interface
 
-          g. Packaging
+      g. Packaging
 
-          h. Legal
+      h. Legal
 
      iv. System models
 
-          a. Scenarios
+      a. Scenarios
 
-          b. Use case model
+      b. Use case model
 
 [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 
-          c. Object model
+      c. Object model
 
 [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
-          d. Dynamic model
+      d. Dynamic model
 
-          e. User interface—navigational paths and screen mock-ups
+      e. User interface—navigational paths and screen mock-ups
 
 4. Glossary
 

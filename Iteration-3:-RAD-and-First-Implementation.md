@@ -24,6 +24,8 @@
       6. Overview
 
 2. Current system
+     
+Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
 
 3. Proposed system
 

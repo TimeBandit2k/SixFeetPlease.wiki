@@ -30,6 +30,10 @@
 3. Proposed system
 
       1. Overview
+      
+      The system we will have in place starts with a web server, which is used for storing user information, message history, current user status, 
+      etc. For client video and audio calling, WebRTC is a great tool to use and is implemented in our system. The prediction algorithm will be 
+      written in C++, as it allows for the use of the users information they provide to be better matched with those that suit them. 
 
       2. Functional requirements
 

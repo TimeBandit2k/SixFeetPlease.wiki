@@ -69,6 +69,6 @@
 
 4. Glossary
 
-      - IPAdress: Internet Protocal Address
+      - IPAddress: Internet Protocal Address
 
 ## First Implementation

@@ -69,4 +69,6 @@
 
 4. Glossary
 
+      - IPAdress: Internet Protocal Address
+
 ## First Implementation

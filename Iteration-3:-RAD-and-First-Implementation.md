@@ -66,7 +66,7 @@
 
          3. Dynamic model
 
-           - Since all activites in the platform model is easy-to-understand, only a Voice Activity Dynamic Model will be provided.
+           - Since all the other interactive activites in the platform model is straight forward, I suggest only a Voice Activity Dynamic Model is need to explain how we will handle multiple real - time communication.
 
          [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 

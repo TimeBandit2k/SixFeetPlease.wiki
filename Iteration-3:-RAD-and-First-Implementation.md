@@ -3,25 +3,15 @@
 
       1. Purpose of the system
     
-      The purpose of this system is to give students who are isolated during this pandemic, a social platform alternative for them to connect with          
-      other students, as well as make it easy for users to come together in their own social groups
+      The purpose of this system is to give students who are isolated during this pandemic, a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups
 
       2. Scope of the system
      
-     This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, 
-     the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
+     This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
 
       3. Objectives and success criteria of the project
     
-    The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to 
-    customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the 
-    system can match users with others like them. 
-
-      4. Definitions, acronyms, and abbreviations
-
-      5. References
-
-      6. Overview
+    The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
 
 2. Current system
      
@@ -31,17 +21,14 @@
 
       1. Overview
       
-      The system we will have in place starts with a web server, which is used for storing user information, message history, current user status, 
-      etc. For client video and audio calling, WebRTC is a great tool to use and is implemented in our system. The prediction algorithm will be 
-      written in C++, as it allows for the use of the user's information they provide to be better matched with those that suit them. 
+      The system we will have in place starts with a web server, which is used for storing user information, message history, current user status, etc. For client video and audio calling, WebRTC is a great tool to use and is implemented in our system. The prediction algorithm will be written in C++, as it allows for the use of the user's information they provide to be better matched with those that suit them. 
 
       2. Functional requirements
-         
-        This system will
-             * Allow for the management of a user’s profile (includes information such as bio, username, and other interests)
-             * Use information from a user’s profile to match users with others of similar interests, including group chats.
-             * Allow for the creation of group chats, ability to invite other users, and those with admin privileges can modify the group chat. 
-             * Allow for voice chat using audio or camera depending on the user’s preference. 
+         - This system will:
+             - Allow for the management of a user’s profile (includes information such as bio, username, and other interests)
+             - Use information from a user’s profile to match users with others of similar interests, including group chats.
+             - Allow for the creation of group chats, ability to invite other users, and those with admin privileges can modify the group chat. 
+             - Allow for voice chat using audio or camera depending on the user’s preference. 
 
       3. Non functional requirements
 

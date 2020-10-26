@@ -85,6 +85,10 @@
            - Voice Channel:
                  - To join a voice channel, simply click on the Voice Channel Name (for ex: General) to connect to the Voice Chat Room, their avatar and name will be display according under the Voice Channel Name, along with other user.
 
+           - Friendlist:
+                 - The user's friendlist will go at the right - column of the screen, where it will display the user's friend's avatar and their status.
+
+
 4. Glossary
 
       - IPAddress: Internet Protocal Address

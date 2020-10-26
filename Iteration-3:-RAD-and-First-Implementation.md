@@ -50,11 +50,15 @@
 
          5. Implementation
 
-              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the web server, and HTML, CSS, and PHP for all other operations.
+              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the webserver, and HTML, CSS, and PHP for all other operations.
 
          6. Interface
 
+              - The system will be real-time interactive, so the user is always looking at the environment in real time. 
+
          7. Legal
+
+             - No personal information will be sold or bought to be used for the system. The only data that the system will ask the user for is that for the matching algorithm, and this is completely optional. 
 
       4. System models
 

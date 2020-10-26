@@ -71,9 +71,19 @@
 
          [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 
-         4. User interface—navigational paths and screen mock-ups
+         4. User interface—navigational paths and screen mock-ups (not finish yet)
 
            [[https://cdn.discordapp.com/attachments/502550760521728011/770102327176462336/unknown.png|alt=unknown]]
+
+           - Social Group: 
+                 - User can click on the rounded Group List (display by avatar on the left column) to navigate between different Group.
+                 - The Social Group that User own (As an Admin User) will be display seperately on the top left corner.
+           
+           - Text Channel:
+                 - User can choose between different text channel, read the message in it, and enter their message in the inbox at the bottom of the screen.
+
+           - Voice Channel:
+                 - To join a voice channel, simply click on the Voice Channel Name (for ex: General) to connect to the Voice Chat Room, their avatar and name will be display according under the Voice Channel Name, along with other user.
 
 4. Glossary
 

@@ -3,19 +3,19 @@
 
       1. Purpose of the system
     
-           * The purpose of this system is to give students who are isolated during this pandemic, a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups
+      The purpose of this system is to give students who are isolated during this pandemic, a social platform alternative for them to connect with other students, as well as make it easy for users to come together in their own social groups
 
       2. Scope of the system
      
-           * This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
+     This platform will allow users to communicate through multiple forms, those being text, audio, and video calling. Using an online web server, the system can host the network that allows for the transfer of messages. WebRTC is also used for audio and video calling functionality. 
 
       3. Objectives and success criteria of the project
     
-           * The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
+    The main objectives of this project are that the system allows for simple text chat, group creation and management, allows the user to customize their profile, and match the user with groups or other users that best suit their interests. The project will have succeeded if the system can match users with others like them. 
 
 2. Current system
      
-   * Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
+   Many other systems exist in this space, such as Snapchat, Facebook, Instagram, and others.  
 
 3. Proposed system
 
@@ -50,6 +50,9 @@
 
          5. Implementation
 
+              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the web server, and HTML, CSS, and PHP for all      
+                other operations.
+
          6. Interface
 
          7. Legal
@@ -66,7 +69,7 @@
 
          3. Dynamic model
 
-           - Since all the other interactive activites in the platform model is straight forward, I suggest only a Voice Activity Dynamic Model is need to explain how we will handle multiple real - time communication.
+           - Since all activites in the platform model is easy-to-understand, only a Voice Activity Dynamic Model will be provided.
 
          [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 

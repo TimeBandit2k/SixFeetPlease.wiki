@@ -73,6 +73,8 @@
 
          4. User interface—navigational paths and screen mock-ups
 
+           [[https://cdn.discordapp.com/attachments/502550760521728011/770102327176462336/unknown.png|alt=unknown]]
+
 4. Glossary
 
       - IPAddress: Internet Protocal Address

@@ -37,7 +37,7 @@
 
       2. Functional requirements
          
-        This system will:
+        This system will
              * Allow for the management of a user’s profile (includes information such as bio, username, and other interests)
              * Use information from a user’s profile to match users with others of similar interests, including group chats.
              * Allow for the creation of group chats, ability to invite other users, and those with admin privileges can modify the group chat. 

@@ -33,7 +33,7 @@
       
       The system we will have in place starts with a web server, which is used for storing user information, message history, current user status, 
       etc. For client video and audio calling, WebRTC is a great tool to use and is implemented in our system. The prediction algorithm will be 
-      written in C++, as it allows for the use of the users information they provide to be better matched with those that suit them. 
+      written in C++, as it allows for the use of the user's information they provide to be better matched with those that suit them. 
 
       2. Functional requirements
          
@@ -46,12 +46,20 @@
       3. Non functional requirements
 
          1. Usability
+         
+         The system will be easy to set up, user friendly, as there is not much to set up. 
 
          2. Reliability
 
+         As the system is built around a web server, it is prone to being inactive, but this should rarely occur. 
+
          3. Performance
 
+         Transitions between different menus or chats should be smooth and seamless
+
          4. Supportability
+
+        The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
 
          5. Implementation
 

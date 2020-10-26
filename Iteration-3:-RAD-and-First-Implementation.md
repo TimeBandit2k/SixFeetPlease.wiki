@@ -96,4 +96,4 @@
 ## First Implementation
 
 - As for the current, the mock UI display of the social platform has been created using CSS language.
-- The Project will use the HTML file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/index.html]]) and CSS file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/styles/main.scss]]) to display the UI of the User.
+- The Project will use the HTML file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/index.html]]) and SCSS file (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/styles/main.scss]]) to display the UI of the User.

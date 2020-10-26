@@ -52,9 +52,7 @@
 
          6. Interface
 
-         7. Packaging
-
-         8. Legal
+         7. Legal
 
       4. System models
 

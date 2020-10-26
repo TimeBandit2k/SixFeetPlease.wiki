@@ -50,8 +50,7 @@
 
          5. Implementation
 
-              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the web server, and HTML, CSS, and PHP for all      
-                other operations.
+              - The system will run on some frameworks, like C++ for the algorithm, HTML, MySQL for the web server, and HTML, CSS, and PHP for all other operations.
 
          6. Interface
 

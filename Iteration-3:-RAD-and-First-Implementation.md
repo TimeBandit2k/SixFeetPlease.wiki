@@ -34,23 +34,19 @@
 
          1. Usability
          
-         - The system will be easy to set up, user friendly, as there is not much to set up. 
-
+              - The system will be easy to set up, user friendly, as there is not much to set up. 
 
          2. Reliability
 
-         - As the system is built around a web server, it is prone to being inactive, but this should rarely occur. 
-
+              - As the system is built around a web server, it is prone to being inactive, but this should rarely occur. 
 
          3. Performance
 
-         - Transitions between different menus or chats should be smooth and seamless
-
+              - Transitions between different menus or chats should be smooth and seamless
 
          4. Supportability
 
-         - The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
-
+              - The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
 
          5. Implementation
 

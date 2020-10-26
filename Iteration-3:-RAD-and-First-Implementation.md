@@ -57,23 +57,21 @@
 
       4. System models
 
-         1. Scenarios
-
-         2. Use case model
+         1. Use case model
 
            [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20case.svg|alt=UML%20case]]
 
-         3. Object model
+         2. Object model
 
            [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Object.svg|alt=UML%20Object]]
 
-         4. Dynamic model
+         3. Dynamic model
 
            - Since all activites in the platform model is easy-to-understand, only a Voice Activity Dynamic Model will be provided.
 
          [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/UML%20Dynamic%20model%20(Voice%20Channel%20Activity).svg|alt=UML%20Dynamic%20model%20(Voice%20Channel%20Activity)]]
 
-         5. User interface—navigational paths and screen mock-ups
+         4. User interface—navigational paths and screen mock-ups
 
 4. Glossary
 

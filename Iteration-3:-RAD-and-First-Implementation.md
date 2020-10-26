@@ -94,3 +94,6 @@
       - IPAddress: Internet Protocal Address
 
 ## First Implementation
+
+      - As for the current, the mock UI display of the social platform has been created using CSS language.
+      - The Project will use CSS (as [[https://github.com/TimeBandit2k/SixFeetPlease/blob/master/index.html]]) to display the UI of the User.

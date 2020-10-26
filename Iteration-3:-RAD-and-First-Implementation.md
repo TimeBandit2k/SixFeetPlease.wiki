@@ -46,7 +46,7 @@
 
          4. Supportability
 
-        The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
+         The system will be able to support most personal computers and run with ease, as this system runs in a web browser. 
 
          5. Implementation
 

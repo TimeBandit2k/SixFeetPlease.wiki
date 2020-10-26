@@ -36,6 +36,12 @@
       written in C++, as it allows for the use of the users information they provide to be better matched with those that suit them. 
 
       2. Functional requirements
+         
+        This system will:
+           - Allow for the management of a user’s profile (includes information such as bio, username, and other interests)
+           - Use information from a user’s profile to match users with others of similar interests, including group chats. 
+           - Allow for the creation of group chats, ability to invite other users, and those with admin privileges can modify the group chat. 
+           - Allow for voice chat using audio or camera depending on the user’s preference. 
 
       3. Non functional requirements
 
